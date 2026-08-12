@@ -8,7 +8,7 @@ Spatial **measurement benchmark** of published tertiary lymphoid structure (TLS)
 
 | Resource | Resolver |
 |----------|----------|
-| Code + frozen analysis outputs (this repo) | `https://doi.org/10.5281/zenodo.PENDING` (GitHub tag `v1.0.0-benchmark`) |
+| Code + frozen analysis outputs (this repo) | `https://doi.org/10.5281/zenodo.21906810` (GitHub tag `v1.0.0-benchmark`) |
 | Methods-lock / OSF registration | `https://osf.io/PENDING` |
 | Primary Visium + expert labels | [10.5281/zenodo.14620362](https://doi.org/10.5281/zenodo.14620362) |
 | PDAC IMC cross-check | [10.5281/zenodo.13764100](https://doi.org/10.5281/zenodo.13764100) |

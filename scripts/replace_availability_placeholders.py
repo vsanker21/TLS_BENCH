@@ -11,8 +11,8 @@ ROOT = Path(r"f:\Tumor Microenvironment\TLS_BENCH")
 STATE = ROOT / "docs" / "availability_resolvers.json"
 
 DEFAULTS = {
-    "TLS_BENCH_ZENODO_DOI": "10.5281/zenodo.PENDING",
-    "TLS_BENCH_ZENODO_DOI_URL": "https://doi.org/10.5281/zenodo.PENDING",
+    "TLS_BENCH_ZENODO_DOI": "10.5281/zenodo.21906810",
+    "TLS_BENCH_ZENODO_DOI_URL": "https://doi.org/10.5281/zenodo.21906810",
     "TLS_BENCH_OSF_URL": "https://osf.io/PENDING",
     "TLS_BENCH_OSF_REGISTRATION_DOI": "PENDING",
     "TLS_BENCH_GITHUB_URL": "https://github.com/vsanker21/TLS_BENCH",

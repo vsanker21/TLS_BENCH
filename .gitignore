@@ -31,3 +31,8 @@ Desktop.ini
 # Optional local agent / IDE
 .cursor/
 agent-transcripts/
+
+docs/_zenodo_upload_bundle.zip
+docs/zenodo_token.txt
+docs/osf_token.txt
+

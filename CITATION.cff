@@ -22,5 +22,5 @@ keywords:
   - benchmark
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.PENDING"
+    value: "10.5281/zenodo.21906810"
     description: "Replace after Zenodo mints DOI from GitHub release tag v1.0.0-benchmark"
