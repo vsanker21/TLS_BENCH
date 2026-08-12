@@ -355,7 +355,7 @@ def main():
         "TCGA expression via UCSC Xena Toil (exploratory Aim 3 only; hard-stop inconclusive). "
         "Analysis code and frozen outputs: https://github.com/vsanker21/TLS_BENCH (release tag v1.0.0-benchmark); "
         "archived code DOI: https://doi.org/10.5281/zenodo.21906810. "
-        "Methods-lock / OSF registration (verifies pre-locked thresholds): https://osf.io/PENDING. "
+        "Methods-lock / OSF registration (verifies pre-locked thresholds): https://osf.io/qpkbf. "
         "Key scripts: aim1_revision_suite.py, aim2_formal_margin.py, aim3_bulk_consequence.py; "
         "plan: docs/AIM1_ANALYSIS_PLAN.md.",
         indent=False,

@@ -26,14 +26,18 @@ API = "https://api.osf.io/v2"
 def token() -> str:
     t = os.environ.get("OSF_TOKEN", "").strip()
     if not t:
-        for p in [ROOT / "docs" / "osf_token.txt", ROOT / "osf_token.txt"]:
+        for p in [
+            Path(r"f:\Tumor Microenvironment") / "OSF Tumor Microenvironment.txt",
+            ROOT / "docs" / "osf_token.txt",
+            ROOT / "osf_token.txt",
+        ]:
             if p.exists():
-                t = p.read_text(encoding="utf-8").strip()
+                t = p.read_text(encoding="utf-8").strip().splitlines()[0].strip()
                 break
     if not t:
         raise SystemExit(
-            "Set OSF_TOKEN or write docs/osf_token.txt "
-            "(create at https://osf.io/settings/tokens with osf.full_write)."
+            "Set OSF_TOKEN or place token in "
+            "'F:\\Tumor Microenvironment\\OSF Tumor Microenvironment.txt'."
         )
     return t
 

@@ -1,0 +1,37 @@
+{
+  "name": "Open-Ended Registration",
+  "schema_version": 3,
+  "schema": {
+    "name": "Open-Ended Registration",
+    "pages": [
+      {
+        "id": "page1",
+        "title": "Summary",
+        "questions": [
+          {
+            "nav": "Summary",
+            "qid": "summary",
+            "type": "string",
+            "format": "textarea",
+            "required": true,
+            "description": "Provide a narrative summary of what is contained in this registration or how it differs from prior registrations. If this project contains documents for a preregistration, please note that here."
+          },
+          {
+            "qid": "uploader",
+            "type": "osf-upload",
+            "format": "osf-upload-toggle",
+            "description": "Add supplemental files or additional information"
+          }
+        ]
+      }
+    ],
+    "title": "Open-Ended Registration",
+    "config": {
+      "hasFiles": true
+    },
+    "version": 3,
+    "description": "You will be asked to provide a narrative summary of what is contained in your project. There is no minimum character length."
+  },
+  "active": true,
+  "description": null
+}
