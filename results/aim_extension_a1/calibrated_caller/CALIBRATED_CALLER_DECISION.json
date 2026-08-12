@@ -1,0 +1,9 @@
+{
+  "n_genes": 57,
+  "mean_auroc_loslo": 0.7430588444949594,
+  "mean_pr_auc_loslo": 0.833864219190448,
+  "mean_brier_loslo": 0.22793881838775726,
+  "fixed_operating_threshold_median_train": 0.16484475926123338,
+  "mean_precision_at_thr": 0.6278242031547759,
+  "mean_recall_at_thr": 0.9368833685694151
+}

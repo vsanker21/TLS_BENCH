@@ -1,0 +1,96 @@
+{
+  "criterion": "small_mean_auroc<0.60 for all candidates AND large_mean_auroc>=0.70 for >=1 candidate",
+  "small_fail_all": false,
+  "large_ok_any": false,
+  "resolution_limit_supported": false,
+  "small_table": [
+    {
+      "signature": "eleven_chemokine_measurable",
+      "size_bin": "small_le200um",
+      "n_components": 87,
+      "mean_auroc": 0.5921821046382373,
+      "median_auroc": 0.5595238095238095,
+      "mean_n_spots": 1.6896551724137931
+    },
+    {
+      "signature": "meylan_tls_rcc",
+      "size_bin": "small_le200um",
+      "n_components": 87,
+      "mean_auroc": 0.6688405039125287,
+      "median_auroc": 0.7829457364341085,
+      "mean_n_spots": 1.6896551724137931
+    },
+    {
+      "signature": "nine_gene_tls",
+      "size_bin": "small_le200um",
+      "n_components": 87,
+      "mean_auroc": 0.6568392816693106,
+      "median_auroc": 0.6830357142857143,
+      "mean_n_spots": 1.6896551724137931
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "size_bin": "small_le200um",
+      "n_components": 87,
+      "mean_auroc": 0.6662226292812515,
+      "median_auroc": 0.7708333333333334,
+      "mean_n_spots": 1.6896551724137931
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "size_bin": "small_le200um",
+      "n_components": 87,
+      "mean_auroc": 0.5921821046382373,
+      "median_auroc": 0.5595238095238095,
+      "mean_n_spots": 1.6896551724137931
+    }
+  ],
+  "large_table": [
+    {
+      "signature": "eleven_chemokine_measurable",
+      "size_bin": "large_ge400um",
+      "n_components": 17,
+      "mean_auroc": 0.5440040533351572,
+      "median_auroc": 0.5288018433179723,
+      "mean_n_spots": 27.235294117647058
+    },
+    {
+      "signature": "meylan_tls_rcc",
+      "size_bin": "large_ge400um",
+      "n_components": 17,
+      "mean_auroc": 0.6003677668248694,
+      "median_auroc": 0.571705426356589,
+      "mean_n_spots": 27.235294117647058
+    },
+    {
+      "signature": "nine_gene_tls",
+      "size_bin": "large_ge400um",
+      "n_components": 17,
+      "mean_auroc": 0.639964417678667,
+      "median_auroc": 0.6046365914786967,
+      "mean_n_spots": 27.235294117647058
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "size_bin": "large_ge400um",
+      "n_components": 17,
+      "mean_auroc": 0.615423776576025,
+      "median_auroc": 0.5935769656699889,
+      "mean_n_spots": 27.235294117647058
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "size_bin": "large_ge400um",
+      "n_components": 17,
+      "mean_auroc": 0.5440040533351572,
+      "median_auroc": 0.5288018433179723,
+      "mean_n_spots": 27.235294117647058
+    }
+  ],
+  "logistic_n_spots_at_p070_eq_0.5": 1.124243318634848,
+  "logistic_diameter_um_at_p070_eq_0.5": 100.0,
+  "logistic_coef_log10n": -0.5463023856387965,
+  "logistic_intercept": 0.02778511155023875,
+  "honest_summary": "Pre-specified resolution-collapse claim not supported; AUROC does not scale up with TLS region size. Failure is not a pure sub-resolution effect.",
+  "n_components": 143
+}

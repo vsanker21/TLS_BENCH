@@ -1,0 +1,8 @@
+sample,method,auroc,pr_auc
+KC2,unsupervised:leiden_oracle_domain,0.6545454545454545,0.8082551594746716
+KC3,unsupervised:leiden_oracle_domain,0.7462121212121212,0.7491292232671543
+LC1,unsupervised:leiden_oracle_domain,0.6550207039337475,0.6475543221297153
+LC2,unsupervised:leiden_oracle_domain,0.3325757575757576,0.6927303038722877
+LC3,unsupervised:leiden_oracle_domain,0.5131506090808416,0.893793337641994
+LC4,unsupervised:leiden_oracle_domain,0.49680420711974105,0.5365398661502923
+LC5,unsupervised:leiden_oracle_domain,0.699020737327189,0.5673188073894742

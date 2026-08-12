@@ -1,0 +1,97 @@
+{
+  "reference": "scanpy.datasets.pbmc3k_processed",
+  "n_spots": 3000,
+  "limitation": "PBMC lymphoid reference isolates composition, not tumour TLS morphogenesis",
+  "summary": [
+    {
+      "signature": "eleven_chemokine_measurable",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.4516988440416159
+    },
+    {
+      "signature": "eleven_chemokine_measurable",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": NaN
+    },
+    {
+      "signature": "eleven_chemokine_measurable",
+      "metric": "pearson_score_vs_purity",
+      "value": -0.1192752359034236
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.4396699124789891
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": NaN
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "metric": "pearson_score_vs_purity",
+      "value": -0.14961840744364396
+    },
+    {
+      "signature": "meylan_tls_rcc",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.7385230557729091
+    },
+    {
+      "signature": "meylan_tls_rcc",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": 0.35
+    },
+    {
+      "signature": "meylan_tls_rcc",
+      "metric": "pearson_score_vs_purity",
+      "value": 0.4482258437526687
+    },
+    {
+      "signature": "nine_gene_tls",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.5034550150698429
+    },
+    {
+      "signature": "nine_gene_tls",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": NaN
+    },
+    {
+      "signature": "nine_gene_tls",
+      "metric": "pearson_score_vs_purity",
+      "value": 0.03816981917167472
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.795382279531096
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": 0.35
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "metric": "pearson_score_vs_purity",
+      "value": 0.5525539975210066
+    },
+    {
+      "signature": "generic_bcell",
+      "metric": "auroc_purity_ge0.35_vs_rest",
+      "value": 0.8043469795108099
+    },
+    {
+      "signature": "generic_bcell",
+      "metric": "min_purity_auroc070_vs_p005",
+      "value": 0.2
+    },
+    {
+      "signature": "generic_bcell",
+      "metric": "pearson_score_vs_purity",
+      "value": 0.5732202802594294
+    }
+  ]
+}

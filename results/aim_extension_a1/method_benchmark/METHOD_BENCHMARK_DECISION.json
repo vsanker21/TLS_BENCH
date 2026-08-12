@@ -1,0 +1,18 @@
+{
+  "best_method": {
+    "method": "signature:meylan_tls_rcc",
+    "mean_auroc": 0.6962189203520708,
+    "mean_pr_auc": 0.7957499993514414,
+    "n_slides": 8,
+    "delta_auroc_vs_bcell": 0.05721674410619926
+  },
+  "bcell_mean_auroc": 0.6390021762458715,
+  "any_method_delta_auroc_gt_0.05": true,
+  "supervised_loslo": {
+    "mean_auroc": 0.6971268846195586,
+    "mean_pr_auc": 0.797894726989542,
+    "delta_vs_bcell": 0.058124708373687106
+  },
+  "spagcn_available": false,
+  "note": "SpaGCN/BayesSpace/RCTD not environment-ready; Leiden-spatial + NNLS used as pre-specified substitutes"
+}

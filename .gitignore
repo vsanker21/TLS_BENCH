@@ -36,3 +36,7 @@ docs/_zenodo_upload_bundle.zip
 docs/zenodo_token.txt
 docs/osf_token.txt
 
+
+data/raw/synthetic_scrna/
+docs/_zenodo_amendment_a1_bundle.zip
+

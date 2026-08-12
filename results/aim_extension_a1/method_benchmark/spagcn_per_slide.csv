@@ -1,0 +1,9 @@
+sample,method,auroc,pr_auc,error
+KC1,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+KC2,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+KC3,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+LC1,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+LC2,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+LC3,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+LC4,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
+LC5,unsupervised:SpaGCN,,,slice indices must be integers or None or have an __index__ method
