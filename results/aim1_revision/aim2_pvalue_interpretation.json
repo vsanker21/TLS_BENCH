@@ -1,0 +1,9 @@
+{
+  "endpoint": "delta_organiser_resid at excluded margin R=3",
+  "n_slides": 6,
+  "mean_delta": 0.013538717825318106,
+  "median_delta": -0.008323052205849162,
+  "wilcoxon_p": 1.0,
+  "correct_interpretation": "At n=6, the two-sided Wilcoxon signed-rank test has a minimum achievable p-value of 0.031 when all signs agree. Observing p=1.0 means the signed ranks balanced exactly (zero net directional signal), not a near-miss of significance. Report as confirmatory null with balanced signs.",
+  "wilcoxon_floor_p_n6": 0.03125
+}

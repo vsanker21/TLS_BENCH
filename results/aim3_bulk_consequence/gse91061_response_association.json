@@ -1,0 +1,34 @@
+{
+  "n_pre_matched": 51,
+  "n_R_vs_PD": 33,
+  "response_counts": {
+    "PD": 23,
+    "SD": 16,
+    "PRCR": 10,
+    "UNK": 2
+  },
+  "11chem": {
+    "n_responder": 10,
+    "n_PD": 23,
+    "mean_responder": 0.07697538779909265,
+    "mean_PD": -0.23264613066884463,
+    "delta_R_minus_PD": 0.3096215184679373,
+    "mannwhitney_p_greater_in_R": 0.056312058039180164
+  },
+  "bcell": {
+    "n_responder": 10,
+    "n_PD": 23,
+    "mean_responder": 0.579902968603621,
+    "mean_PD": -0.1575150516472228,
+    "delta_R_minus_PD": 0.7374180202508438,
+    "mannwhitney_p_greater_in_R": 0.11608695958927856
+  },
+  "11chem_resid": {
+    "n_responder": 10,
+    "n_PD": 23,
+    "mean_responder": -0.07518316490457524,
+    "mean_PD": -0.19131635036888,
+    "delta_R_minus_PD": 0.11613318546430476,
+    "mannwhitney_p_greater_in_R": 0.2590247005546279
+  }
+}

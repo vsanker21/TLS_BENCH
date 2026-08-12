@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "pdac_summary": {
+    "n_samples": 12,
+    "mean_delta_organiser_resid": 0.08537223528831454,
+    "median_delta_organiser_resid": 0.07887739907064431,
+    "n_pos_delta": 9,
+    "n_p_lt_0_05": 6
+  },
+  "imc_summary": {
+    "TLA_vs_LN_organiser_resid": {
+      "n_TLA": 17,
+      "n_LN": 6,
+      "mean_TLA": -0.0037327155584008,
+      "mean_LN": 0.010576027415468916,
+      "delta_TLA_minus_LN": -0.014308742973869717,
+      "p_greater_TLA": 0.620414673046252
+    },
+    "Peri_vs_Intra_TLA_organiser_resid": {
+      "n_Peri": 6,
+      "n_Intra": 11,
+      "mean_Peri": -0.044079455175113975,
+      "mean_Intra": 0.018274596959806388,
+      "delta_Peri_minus_Intra": -0.06235405213492036,
+      "p_two_sided": 0.061570782159017456
+    }
+  },
+  "artifacts": {
+    "pdac": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim2\\aim2_pdac_coda_crosscheck.csv",
+    "imc": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim2\\aim2_imc_roi_scores.csv"
+  }
+}

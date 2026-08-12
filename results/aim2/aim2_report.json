@@ -1,0 +1,89 @@
+{
+  "status": "ok",
+  "definition": {
+    "mature": [
+      "GC",
+      "MTLS"
+    ],
+    "early": [
+      "ETLS"
+    ],
+    "label_column": "manual_anno_tls"
+  },
+  "caveat": "Exploratory Aim2 contrast only; within-slide Mann-Whitney ignores spatial dependence. Formal Aim2 will use excluded-margin paired contrasts + spatial models.",
+  "summary": [
+    {
+      "signature": "organiser_fibroblast",
+      "scorer": "mean_z",
+      "n_slides": 7,
+      "mean_delta": 0.3864763653061698,
+      "median_delta": 0.23993422409198673,
+      "n_slides_p_lt_0_05": 5,
+      "n_slides_delta_pos": 6
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "scorer": "mean_z",
+      "n_slides": 7,
+      "mean_delta": 0.35357805596465847,
+      "median_delta": 0.280439951171606,
+      "n_slides_p_lt_0_05": 5,
+      "n_slides_delta_pos": 5
+    },
+    {
+      "signature": "generic_bcell",
+      "scorer": "mean_z",
+      "n_slides": 7,
+      "mean_delta": 0.2903345862572205,
+      "median_delta": 0.2802967130032859,
+      "n_slides_p_lt_0_05": 3,
+      "n_slides_delta_pos": 5
+    },
+    {
+      "signature": "generic_bcell",
+      "scorer": "rank_mean",
+      "n_slides": 7,
+      "mean_delta": 0.041669915013374824,
+      "median_delta": 0.0408725764191431,
+      "n_slides_p_lt_0_05": 4,
+      "n_slides_delta_pos": 5
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "scorer": "rank_mean",
+      "n_slides": 7,
+      "mean_delta": 0.020064444675736617,
+      "median_delta": 0.013177265133805238,
+      "n_slides_p_lt_0_05": 3,
+      "n_slides_delta_pos": 5
+    },
+    {
+      "signature": "organiser_fibroblast",
+      "scorer": "rank_mean",
+      "n_slides": 7,
+      "mean_delta": 0.01667167900512342,
+      "median_delta": 0.010384597411520868,
+      "n_slides_p_lt_0_05": 5,
+      "n_slides_delta_pos": 7
+    },
+    {
+      "signature": "trafficking_lec_hev",
+      "scorer": "rank_mean",
+      "n_slides": 7,
+      "mean_delta": -0.005322544793692525,
+      "median_delta": -0.0035551284102588454,
+      "n_slides_p_lt_0_05": 0,
+      "n_slides_delta_pos": 2
+    },
+    {
+      "signature": "trafficking_lec_hev",
+      "scorer": "mean_z",
+      "n_slides": 7,
+      "mean_delta": -0.05270832409419919,
+      "median_delta": -0.013791235629823761,
+      "n_slides_p_lt_0_05": 1,
+      "n_slides_delta_pos": 2
+    }
+  ],
+  "headline": "Aim2 exploratory: organiser/trafficking programmes show mixed mature>early enrichment; interpret as nomination for spatial-paired Aim2, not causal proof."
+}

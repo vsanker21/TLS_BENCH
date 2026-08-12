@@ -1,0 +1,35 @@
+{
+  "title": "TLS-BENCH: spatial benchmark of tertiary lymphoid structure gene signatures (code and analysis outputs)",
+  "description": "Computational benchmark of published TLS transcriptomic signatures against expert Visium spot labels (Zenodo 14620362) with PDAC CODA transfer (GSE277116). Pre-locked thresholds: mean Δ PR-AUC vs generic B-cell &gt; +0.05 advantage; &lt; −0.02 failure. Includes Aim 1–2 analysis code/results and an exploratory Aim 3 bulk-consequence attempt (TCGA/ICI) that did not meet pre-specified class-changing gates (hard stop: submit spatial benchmark as stands). Primary data remain at upstream Zenodo/GEO deposits.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "tertiary lymphoid structures",
+    "TLS",
+    "spatial transcriptomics",
+    "Visium",
+    "gene signatures",
+    "benchmark",
+    "tumor microenvironment"
+  ],
+  "communities": [],
+  "creators": [
+    {
+      "name": "TN Omics",
+      "affiliation": ""
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14620362",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.13764100",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ]
+}

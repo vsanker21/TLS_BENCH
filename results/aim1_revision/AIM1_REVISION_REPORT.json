@@ -1,0 +1,271 @@
+{
+  "title_recommendation": "A generic B-cell programme outperforms published TLS signatures for spatial TLS versus inflammatory-aggregate detection",
+  "ccl3_platform": {
+    "operational_panel": "eleven_chemokine_measurable",
+    "bulk_concordance": {
+      "source": "TCGA Toil RSEM gene TPM (UCSC Xena)",
+      "dataset": "tcga_RSEM_gene_tpm",
+      "n_samples": 2500,
+      "pearson_r_11_vs_12": 0.9955065678232629,
+      "pearson_p": 0.0,
+      "spearman_r_11_vs_12": 0.9957300437328072,
+      "spearman_p": 0.0,
+      "interpretation": "If r\u22481, the Visium-measurable 11-gene subset recapitulates the full 12-chemokine bulk score; spatial failure of the measurable panel is not an artefact of omitting a non-recoverable CCL3 alone."
+    },
+    "framing": "12-chemokine cannot be completely measured on Visium (CCL3 absent). Measurable 11-gene subset is platform-honest; bulk TCGA r\u22480.996 vs full 12-gene."
+  },
+  "visium_leaderboard": [
+    {
+      "cohort": "zenodo_usz_expert",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 8,
+      "mean_delta_pr": 0.036336415326514215,
+      "median_delta_pr": 0.0238521271431383,
+      "mean_delta_auroc": 0.05721674410619935,
+      "mean_pr": 0.7957499993514414,
+      "mean_pr_bcell": 0.7594135840249272,
+      "mean_auroc": 0.6962189203520708,
+      "mean_prevalence": 0.6082877302102718,
+      "n_wins_pr": 6,
+      "mean_delta_ap_minus_prev": 0.036336415326514215,
+      "jackknife_se": 0.016139573474847783,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "zenodo_usz_expert",
+      "signature": "pdac_tls_maturation_core",
+      "n_slides": 8,
+      "mean_delta_pr": 0.028357135687967425,
+      "median_delta_pr": 0.0129715562837416,
+      "mean_delta_auroc": 0.03837619468395648,
+      "mean_pr": 0.7877707197128947,
+      "mean_pr_bcell": 0.7594135840249272,
+      "mean_auroc": 0.677378370929828,
+      "mean_prevalence": 0.6082877302102718,
+      "n_wins_pr": 6,
+      "mean_delta_ap_minus_prev": 0.028357135687967425,
+      "jackknife_se": 0.01965481827159903,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "zenodo_usz_expert",
+      "signature": "nine_gene_tls",
+      "n_slides": 8,
+      "mean_delta_pr": -0.020832382575795512,
+      "median_delta_pr": -0.0010451074457291003,
+      "mean_delta_auroc": 0.007491591344707348,
+      "mean_pr": 0.7385812014491318,
+      "mean_pr_bcell": 0.7594135840249272,
+      "mean_auroc": 0.6464937675905789,
+      "mean_prevalence": 0.6082877302102718,
+      "n_wins_pr": 4,
+      "mean_delta_ap_minus_prev": -0.020832382575795512,
+      "jackknife_se": 0.02019929544191986,
+      "verdict": "signature_failure"
+    },
+    {
+      "cohort": "zenodo_usz_expert",
+      "signature": "eleven_chemokine_measurable",
+      "n_slides": 8,
+      "mean_delta_pr": -0.04333916006144106,
+      "median_delta_pr": -0.0436835909298273,
+      "mean_delta_auroc": -0.043838779004213534,
+      "mean_pr": 0.7160744239634861,
+      "mean_pr_bcell": 0.7594135840249272,
+      "mean_auroc": 0.5951633972416579,
+      "mean_prevalence": 0.6082877302102718,
+      "n_wins_pr": 1,
+      "mean_delta_ap_minus_prev": -0.04333916006144106,
+      "jackknife_se": 0.017185178389667835,
+      "verdict": "signature_failure"
+    },
+    {
+      "cohort": "zenodo_usz_expert",
+      "signature": "twelve_chemokine_tls",
+      "n_slides": 8,
+      "mean_delta_pr": -0.04333916006144106,
+      "median_delta_pr": -0.0436835909298273,
+      "mean_delta_auroc": -0.043838779004213534,
+      "mean_pr": 0.7160744239634861,
+      "mean_pr_bcell": 0.7594135840249272,
+      "mean_auroc": 0.5951633972416579,
+      "mean_prevalence": 0.6082877302102718,
+      "n_wins_pr": 1,
+      "mean_delta_ap_minus_prev": -0.04333916006144106,
+      "jackknife_se": 0.017185178389667835,
+      "verdict": "signature_failure"
+    }
+  ],
+  "organ_meylan": [
+    {
+      "organ": "kidney",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 3,
+      "mean_delta_pr": 0.014429509892170733,
+      "mean_delta_auroc": 0.016186425239581435,
+      "mean_prevalence": 0.5943029963214993
+    },
+    {
+      "organ": "lung",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 5,
+      "mean_delta_pr": 0.0494805585871203,
+      "mean_delta_auroc": 0.08183493542617011,
+      "mean_prevalence": 0.6166785705435354
+    }
+  ],
+  "organ_all_top": [
+    {
+      "organ": "kidney",
+      "signature": "eleven_chemokine_measurable",
+      "n_slides": 3,
+      "mean_delta_pr": -0.09294661797910331,
+      "mean_delta_auroc": -0.12445587819341959,
+      "mean_prevalence": 0.5943029963214993
+    },
+    {
+      "organ": "kidney",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 3,
+      "mean_delta_pr": 0.014429509892170733,
+      "mean_delta_auroc": 0.016186425239581435,
+      "mean_prevalence": 0.5943029963214993
+    },
+    {
+      "organ": "kidney",
+      "signature": "pdac_tls_maturation_core",
+      "n_slides": 3,
+      "mean_delta_pr": -0.0038519430168257322,
+      "mean_delta_auroc": -0.032641036212464766,
+      "mean_prevalence": 0.5943029963214993
+    },
+    {
+      "organ": "lung",
+      "signature": "eleven_chemokine_measurable",
+      "n_slides": 5,
+      "mean_delta_pr": -0.01357468531084372,
+      "mean_delta_auroc": 0.004531480509310099,
+      "mean_prevalence": 0.6166785705435354
+    },
+    {
+      "organ": "lung",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 5,
+      "mean_delta_pr": 0.0494805585871203,
+      "mean_delta_auroc": 0.08183493542617011,
+      "mean_prevalence": 0.6166785705435354
+    },
+    {
+      "organ": "lung",
+      "signature": "pdac_tls_maturation_core",
+      "n_slides": 5,
+      "mean_delta_pr": 0.04768258291084332,
+      "mean_delta_auroc": 0.08098653322180922,
+      "mean_prevalence": 0.6166785705435354
+    }
+  ],
+  "division_of_labour": {
+    "bcell_mean_auroc_mature_vs_early": 0.5162546016583338,
+    "best_structured": {
+      "programme": "organiser_fibroblast",
+      "n_slides": 7,
+      "mean_auroc": 0.6059943000040174,
+      "mean_auroc_bcell": 0.5162546016583338,
+      "mean_delta_auroc_vs_bcell": 0.0897396983456838,
+      "n_slides_beats_bcell": 5,
+      "wilcoxon_p_delta": 0.15625,
+      "mean_pr_auc": 0.6382621275200066,
+      "mean_delta_pr_vs_bcell": 0.0459965307282113
+    },
+    "bcell_near_chance": true,
+    "structured_beats_bcell": true,
+    "division_of_labour": true,
+    "note": "B-cell detects TLS vs INFL but fails to stage mature vs early; structured/organiser programmes provide staging signal."
+  },
+  "pdac_replication": [
+    {
+      "cohort": "pdac_coda",
+      "signature": "meylan_tls_rcc",
+      "n_slides": 12,
+      "mean_delta_pr": 0.019043568358706058,
+      "median_delta_pr": 0.02102072313195645,
+      "mean_delta_auroc": 0.010847408109605558,
+      "mean_pr": 0.671588504967283,
+      "mean_pr_bcell": 0.6525449366085768,
+      "mean_auroc": 0.6180355774903283,
+      "mean_prevalence": 0.5489232883077152,
+      "n_wins_pr": 9,
+      "jackknife_se": 0.010634665038143696,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "pdac_coda",
+      "signature": "pdac_tls_maturation_core",
+      "n_slides": 12,
+      "mean_delta_pr": 0.012431016123075128,
+      "median_delta_pr": 0.01779636734647725,
+      "mean_delta_auroc": 0.0038089726419347405,
+      "mean_pr": 0.664975952731652,
+      "mean_pr_bcell": 0.6525449366085768,
+      "mean_auroc": 0.6109971420226575,
+      "mean_prevalence": 0.5489232883077152,
+      "n_wins_pr": 9,
+      "jackknife_se": 0.010671194446408017,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "pdac_coda",
+      "signature": "eleven_chemokine_measurable",
+      "n_slides": 12,
+      "mean_delta_pr": 0.0028775052588760584,
+      "median_delta_pr": 0.02075750945944855,
+      "mean_delta_auroc": -0.001255109141405675,
+      "mean_pr": 0.6554224418674529,
+      "mean_pr_bcell": 0.6525449366085768,
+      "mean_auroc": 0.605933060239317,
+      "mean_prevalence": 0.5489232883077152,
+      "n_wins_pr": 8,
+      "jackknife_se": 0.01268180474791131,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "pdac_coda",
+      "signature": "twelve_chemokine_tls",
+      "n_slides": 12,
+      "mean_delta_pr": 0.0028775052588760584,
+      "median_delta_pr": 0.02075750945944855,
+      "mean_delta_auroc": -0.001255109141405675,
+      "mean_pr": 0.6554224418674529,
+      "mean_pr_bcell": 0.6525449366085768,
+      "mean_auroc": 0.605933060239317,
+      "mean_prevalence": 0.5489232883077152,
+      "n_wins_pr": 8,
+      "jackknife_se": 0.01268180474791131,
+      "verdict": "cautionary"
+    },
+    {
+      "cohort": "pdac_coda",
+      "signature": "nine_gene_tls",
+      "n_slides": 12,
+      "mean_delta_pr": -0.002479113127808767,
+      "median_delta_pr": -0.0035482490482520003,
+      "mean_delta_auroc": 0.0035253267724666255,
+      "mean_pr": 0.650065823480768,
+      "mean_pr_bcell": 0.6525449366085768,
+      "mean_auroc": 0.6107134961531894,
+      "mean_prevalence": 0.5489232883077152,
+      "n_wins_pr": 6,
+      "jackknife_se": 0.010672822173218379,
+      "verdict": "cautionary"
+    }
+  ],
+  "aim2_pvalue_note": {
+    "endpoint": "delta_organiser_resid at excluded margin R=3",
+    "n_slides": 6,
+    "mean_delta": 0.013538717825318106,
+    "median_delta": -0.008323052205849162,
+    "wilcoxon_p": 1.0,
+    "correct_interpretation": "At n=6, the two-sided Wilcoxon signed-rank test has a minimum achievable p-value of 0.031 when all signs agree. Observing p=1.0 means the signed ranks balanced exactly (zero net directional signal), not a near-miss of significance. Report as confirmatory null with balanced signs.",
+    "wilcoxon_floor_p_n6": 0.03125
+  }
+}

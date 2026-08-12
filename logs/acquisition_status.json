@@ -1,0 +1,57 @@
+{
+  "zenodo_14620362": {
+    "exists": true,
+    "size": 2086265101,
+    "verified": true
+  },
+  "GSE277116": {
+    "n_files": 2,
+    "bytes": 557820871,
+    "files": [
+      "GSE277116_CODA_annotations.txt.gz",
+      "GSE277116_RAW.tar"
+    ]
+  },
+  "GSE280313": {
+    "n_files": 2,
+    "bytes": 142329736,
+    "files": [
+      "GSE280313_probe_set.csv.gz",
+      "GSE280313_RAW.tar"
+    ]
+  },
+  "GSE226997": {
+    "n_files": 1,
+    "bytes": 44193679360,
+    "files": [
+      "GSE226997_RAW.tar"
+    ],
+    "status": "COMPLETE",
+    "verified_size": 44193679360
+  },
+  "GSE280318": {
+    "n_files": 0,
+    "bytes": 0,
+    "files": []
+  },
+  "zenodo_13764100": {
+    "n_files": 26,
+    "bytes": 42656345
+  },
+  "tenx": {
+    "n_files": 35,
+    "bytes": 74042894364
+  },
+  "github": {
+    "n_files": 36
+  },
+  "signatures": [
+    "tls_signature_panel.json"
+  ],
+  "gate0": {
+    "status": "ok",
+    "branch": "aim1_with_signature_failure_coprimary",
+    "report": "results/gate0/gate0_report.json",
+    "decision": "results/gate0/GATE0_DECISION.md"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "status": "ok",
+  "n_slides": 8,
+  "primary_task": "tls_vs_infl",
+  "primary_control": "generic_bcell",
+  "candidates": [
+    "meylan_tls_rcc",
+    "twelve_chemokine_tls",
+    "nine_gene_tls",
+    "pdac_tls_maturation_core"
+  ],
+  "leaderboard_mean_z": [
+    {
+      "signature": "meylan_tls_rcc",
+      "scorer": "mean_z",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": 0.03633641532651424,
+      "jackknife_se": 0.016139573474847787,
+      "verdict": "cautionary",
+      "n_slides": 8
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "scorer": "mean_z",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": 0.02835713568796744,
+      "jackknife_se": 0.01965481827159904,
+      "verdict": "cautionary",
+      "n_slides": 8
+    },
+    {
+      "signature": "nine_gene_tls",
+      "scorer": "mean_z",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": -0.020832382575795512,
+      "jackknife_se": 0.020199295441919875,
+      "verdict": "signature_failure",
+      "n_slides": 8
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "scorer": "mean_z",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": -0.04333916006144109,
+      "jackknife_se": 0.01718517838966783,
+      "verdict": "signature_failure",
+      "n_slides": 8
+    }
+  ],
+  "leaderboard_rank_mean": [
+    {
+      "signature": "meylan_tls_rcc",
+      "scorer": "rank_mean",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": 0.01256711635822702,
+      "verdict": "cautionary",
+      "n_slides": 8
+    },
+    {
+      "signature": "twelve_chemokine_tls",
+      "scorer": "rank_mean",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": -0.08920734983699297,
+      "verdict": "signature_failure",
+      "n_slides": 8
+    },
+    {
+      "signature": "nine_gene_tls",
+      "scorer": "rank_mean",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": -0.05185153503820242,
+      "verdict": "signature_failure",
+      "n_slides": 8
+    },
+    {
+      "signature": "pdac_tls_maturation_core",
+      "scorer": "rank_mean",
+      "task": "tls_vs_infl",
+      "mean_delta_pr_auc_vs_bcell": 0.014817895156278793,
+      "verdict": "cautionary",
+      "n_slides": 8
+    }
+  ],
+  "headline": "Aim1: no candidate TLS signature clears +0.05 mean \u0394 PR-AUC vs generic B-cell on TLS-vs-INFL; 12-chemokine remains a signature-failure contrast.",
+  "artifacts": {
+    "per_slide": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim1\\aim1_per_slide_metrics.csv",
+    "summary_all": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim1\\aim1_summary_all_slides.csv",
+    "summary_clean": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim1\\aim1_summary_excl_KC2_LC4.csv",
+    "leaderboard_mean_z": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim1\\aim1_leaderboard_mean_z.csv",
+    "analysis_plan": "f:\\Tumor Microenvironment\\TLS_BENCH\\docs\\AIM1_ANALYSIS_PLAN.md"
+  }
+}

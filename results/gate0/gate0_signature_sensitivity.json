@@ -1,0 +1,256 @@
+{
+  "primary_task": "TLS vs INFL PR-AUC delta (signature - generic_bcell)",
+  "summary_by_signature": {
+    "meylan_tls_rcc": {
+      "mean": 0.036336,
+      "median": 0.023852,
+      "min": -0.006794,
+      "max": 0.124176
+    },
+    "nine_gene_tls": {
+      "mean": -0.020832,
+      "median": -0.001045,
+      "min": -0.111048,
+      "max": 0.035089
+    },
+    "pdac_tls_maturation_core": {
+      "mean": 0.028357,
+      "median": 0.012972,
+      "min": -0.055082,
+      "max": 0.109881
+    },
+    "twelve_chemokine_tls": {
+      "mean": -0.043339,
+      "median": -0.043684,
+      "min": -0.100081,
+      "max": 0.039035
+    }
+  },
+  "rows": [
+    {
+      "sample": "KC1",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.8376970003929958,
+      "pr_auc_bcell": 0.923466929769451,
+      "delta": -0.08576992937645522
+    },
+    {
+      "sample": "KC1",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.9594721764297283,
+      "pr_auc_bcell": 0.923466929769451,
+      "delta": 0.03600524666027727
+    },
+    {
+      "sample": "KC1",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.8323826166731849,
+      "pr_auc_bcell": 0.923466929769451,
+      "delta": -0.09108431309626608
+    },
+    {
+      "sample": "KC1",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.9667028022137415,
+      "pr_auc_bcell": 0.923466929769451,
+      "delta": 0.0432358724442905
+    },
+    {
+      "sample": "KC2",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.8623782578617945,
+      "pr_auc_bcell": 0.9553668362890564,
+      "delta": -0.09298857842726194
+    },
+    {
+      "sample": "KC2",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.948572947627862,
+      "pr_auc_bcell": 0.9553668362890564,
+      "delta": -0.006793888661194347
+    },
+    {
+      "sample": "KC2",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.8443186463316115,
+      "pr_auc_bcell": 0.9553668362890564,
+      "delta": -0.11104818995744492
+    },
+    {
+      "sample": "KC2",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.9002848437058405,
+      "pr_auc_bcell": 0.9553668362890564,
+      "delta": -0.05508199258321589
+    },
+    {
+      "sample": "KC3",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.6755298106699246,
+      "pr_auc_bcell": 0.7756111568035174,
+      "delta": -0.10008134613359287
+    },
+    {
+      "sample": "KC3",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.7896883284809468,
+      "pr_auc_bcell": 0.7756111568035174,
+      "delta": 0.01407717167742939
+    },
+    {
+      "sample": "KC3",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.7236762306234544,
+      "pr_auc_bcell": 0.7756111568035174,
+      "delta": -0.05193492618006301
+    },
+    {
+      "sample": "KC3",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.7759014478919656,
+      "pr_auc_bcell": 0.7756111568035174,
+      "delta": 0.0002902910884481358
+    },
+    {
+      "sample": "LC1",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.6896333318519929,
+      "pr_auc_bcell": 0.730893159484207,
+      "delta": -0.04125982763221403
+    },
+    {
+      "sample": "LC1",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.8550692282174186,
+      "pr_auc_bcell": 0.730893159484207,
+      "delta": 0.12417606873321163
+    },
+    {
+      "sample": "LC1",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.7641824267779305,
+      "pr_auc_bcell": 0.730893159484207,
+      "delta": 0.0332892672937235
+    },
+    {
+      "sample": "LC1",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.8336553035177382,
+      "pr_auc_bcell": 0.730893159484207,
+      "delta": 0.10276214403353123
+    },
+    {
+      "sample": "LC2",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.8777876002880947,
+      "pr_auc_bcell": 0.8886062256720808,
+      "delta": -0.010818625383986147
+    },
+    {
+      "sample": "LC2",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.9008904192916354,
+      "pr_auc_bcell": 0.8886062256720808,
+      "delta": 0.012284193619554573
+    },
+    {
+      "sample": "LC2",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.8773726734194751,
+      "pr_auc_bcell": 0.8886062256720808,
+      "delta": -0.011233552252605694
+    },
+    {
+      "sample": "LC2",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.8884332178264808,
+      "pr_auc_bcell": 0.8886062256720808,
+      "delta": -0.00017300784560003724
+    },
+    {
+      "sample": "LC3",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.8959478385280983,
+      "pr_auc_bcell": 0.9046705678269986,
+      "delta": -0.008722729298900278
+    },
+    {
+      "sample": "LC3",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.8990622305740614,
+      "pr_auc_bcell": 0.9046705678269986,
+      "delta": -0.00560833725293719
+    },
+    {
+      "sample": "LC3",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.9397591344794435,
+      "pr_auc_bcell": 0.9046705678269986,
+      "delta": 0.035088566652444864
+    },
+    {
+      "sample": "LC3",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.9078273335771853,
+      "pr_auc_bcell": 0.9046705678269986,
+      "delta": 0.003156765750186641
+    },
+    {
+      "sample": "LC4",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.5732223451465497,
+      "pr_auc_bcell": 0.5341872351582273,
+      "delta": 0.03903510998832238
+    },
+    {
+      "sample": "LC4",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.5678143177670747,
+      "pr_auc_bcell": 0.5341872351582273,
+      "delta": 0.03362708260884739
+    },
+    {
+      "sample": "LC4",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.5433305725193748,
+      "pr_auc_bcell": 0.5341872351582273,
+      "delta": 0.009143337361147474
+    },
+    {
+      "sample": "LC4",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.5569735819755239,
+      "pr_auc_bcell": 0.5341872351582273,
+      "delta": 0.022786346817296632
+    },
+    {
+      "sample": "LC5",
+      "sig": "twelve_chemokine_tls",
+      "pr_auc": 0.3163992069684385,
+      "pr_auc_bcell": 0.3625065611958791,
+      "delta": -0.04610735422744061
+    },
+    {
+      "sample": "LC5",
+      "sig": "meylan_tls_rcc",
+      "pr_auc": 0.4454303464228043,
+      "pr_auc_bcell": 0.3625065611958791,
+      "delta": 0.08292378522692523
+    },
+    {
+      "sample": "LC5",
+      "sig": "nine_gene_tls",
+      "pr_auc": 0.38362731076857887,
+      "pr_auc_bcell": 0.3625065611958791,
+      "delta": 0.02112074957269977
+    },
+    {
+      "sample": "LC5",
+      "sig": "pdac_tls_maturation_core",
+      "pr_auc": 0.4723872269946814,
+      "pr_auc_bcell": 0.3625065611958791,
+      "delta": 0.10988066579880229
+    }
+  ],
+  "interpretation": "If mean delta < -0.02 across candidate TLS signatures, Gate0 signature-failure headline is robust to signature choice."
+}

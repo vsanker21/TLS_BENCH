@@ -1,0 +1,49 @@
+{
+  "verdict": "inconclusive",
+  "rationale": [
+    "11-chemokine FOCUS did not meet p<0.01 prognostic threshold",
+    "observed p=0.026378009328556492, HR=0.9402130271097302",
+    "ICI GSE91061 pre-Rx 11chem delta R-PD=0.3096215184679373 p=0.056312058039180164"
+  ],
+  "recommendation": "Hard stop: bulk consequence inconclusive. Submit the spatial benchmark paper as it stands.",
+  "tcga_focus_key": {
+    "chem": {
+      "label": "11-chemokine FOCUS (strata=cancer)",
+      "n": 3934,
+      "n_events": 1349,
+      "HR": 0.9402130271097302,
+      "HR_low95": 0.8904193455675332,
+      "HR_high95": 0.9927912513888615,
+      "p": 0.026378009328556492,
+      "concordance": 0.517407391495806
+    },
+    "bcell": {
+      "label": "generic B-cell FOCUS (strata=cancer)",
+      "n": 3934,
+      "n_events": 1349,
+      "HR": 0.8679064189480303,
+      "HR_low95": 0.8167002440418825,
+      "HR_high95": 0.9223231626860697,
+      "p": 4.967533214444023e-06,
+      "concordance": 0.5480253901425242
+    },
+    "resid": {
+      "label": "11-chemokine residual|B-cell FOCUS",
+      "n": 3934,
+      "n_events": 1349,
+      "HR": 1.0443603217814639,
+      "HR_low95": 0.9901633685271103,
+      "HR_high95": 1.1015237650468788,
+      "p": 0.1103955047790815,
+      "concordance": 0.5334883521110121
+    }
+  },
+  "ici_11chem": {
+    "n_responder": 10,
+    "n_PD": 23,
+    "mean_responder": 0.07697538779909265,
+    "mean_PD": -0.23264613066884463,
+    "delta_R_minus_PD": 0.3096215184679373,
+    "mannwhitney_p_greater_in_R": 0.056312058039180164
+  }
+}

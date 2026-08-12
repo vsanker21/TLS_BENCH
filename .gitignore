@@ -1,0 +1,33 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+.env.*
+*.token
+osf_token.txt
+zenodo_token.txt
+
+# Large primary data (cite upstream deposits; do not ship in code DOI)
+data/raw/**
+!data/raw/signatures/
+!data/raw/signatures/**
+data/processed/**
+data/raw/bulk_consequence/**
+
+# Local scratch
+*.tmp
+*.log
+~$*
+Thumbs.db
+Desktop.ini
+
+# Optional local agent / IDE
+.cursor/
+agent-transcripts/

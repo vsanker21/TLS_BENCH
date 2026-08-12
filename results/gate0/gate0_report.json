@@ -1,0 +1,302 @@
+{
+  "status": "ok",
+  "samples": [
+    {
+      "sample_id": "KC1",
+      "n_obs": 3690,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 2243,
+        "TUM": 1088,
+        "NOR": 282,
+        "TLS": 42,
+        "INFL": 35
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 2243,
+        "TUM": 1088,
+        "NOR": 282,
+        "TLS": 42,
+        "INFL": 35
+      },
+      "n_tls": 42,
+      "n_infl": 35,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.18177743488404446,
+      "tls_vs_rest_pr_auc_bcell": 0.4914474901976069,
+      "tls_vs_rest_auroc_12chem": 0.7637010676156584,
+      "tls_vs_rest_auroc_bcell": 0.8795543128283342,
+      "tls_vs_infl_pr_auc_12chem": 0.8376970003929958,
+      "tls_vs_infl_pr_auc_bcell": 0.923466929769451,
+      "tls_vs_infl_auroc_12chem": 0.8227891156462586,
+      "tls_vs_infl_auroc_bcell": 0.8976190476190475,
+      "delta_pr_auc_tls_vs_infl": -0.08576992937645522
+    },
+    {
+      "sample_id": "KC2",
+      "n_obs": 1870,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1093,
+        "TUM": 481,
+        "NOR": 255,
+        "TLS": 30,
+        "INFL": 11
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1093,
+        "TUM": 481,
+        "NOR": 255,
+        "TLS": 30,
+        "INFL": 11
+      },
+      "n_tls": 30,
+      "n_infl": 11,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.28945493654215576,
+      "tls_vs_rest_pr_auc_bcell": 0.4634557406680549,
+      "tls_vs_rest_auroc_12chem": 0.7338241856314145,
+      "tls_vs_rest_auroc_bcell": 0.8595493083444891,
+      "tls_vs_infl_pr_auc_12chem": 0.8623782578617945,
+      "tls_vs_infl_pr_auc_bcell": 0.9553668362890564,
+      "tls_vs_infl_auroc_12chem": 0.6666666666666666,
+      "tls_vs_infl_auroc_bcell": 0.8787878787878788,
+      "delta_pr_auc_tls_vs_infl": -0.09298857842726194
+    },
+    {
+      "sample_id": "KC3",
+      "n_obs": 2654,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1113,
+        "NOR": 840,
+        "TUM": 440,
+        "TLS": 132,
+        "INFL": 129
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1113,
+        "NOR": 840,
+        "TUM": 440,
+        "TLS": 132,
+        "INFL": 129
+      },
+      "n_tls": 132,
+      "n_infl": 129,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.27025053921680126,
+      "tls_vs_rest_pr_auc_bcell": 0.554939872403848,
+      "tls_vs_rest_auroc_12chem": 0.7416607523066004,
+      "tls_vs_rest_auroc_bcell": 0.8442238208916705,
+      "tls_vs_infl_pr_auc_12chem": 0.6755298106699246,
+      "tls_vs_infl_pr_auc_bcell": 0.7756111568035174,
+      "tls_vs_infl_auroc_12chem": 0.6667253934695795,
+      "tls_vs_infl_auroc_bcell": 0.7531418839558374,
+      "delta_pr_auc_tls_vs_infl": -0.10008134613359287
+    },
+    {
+      "sample_id": "LC1",
+      "n_obs": 4361,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1886,
+        "NOR": 1646,
+        "TUM": 579,
+        "TLS": 138,
+        "INFL": 112
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1886,
+        "NOR": 1646,
+        "TUM": 579,
+        "TLS": 138,
+        "INFL": 112
+      },
+      "n_tls": 138,
+      "n_infl": 112,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.15783594527408115,
+      "tls_vs_rest_pr_auc_bcell": 0.414249849300548,
+      "tls_vs_rest_auroc_12chem": 0.6321928894346152,
+      "tls_vs_rest_auroc_bcell": 0.8370293886005222,
+      "tls_vs_infl_pr_auc_12chem": 0.6896333318519929,
+      "tls_vs_infl_pr_auc_bcell": 0.730893159484207,
+      "tls_vs_infl_auroc_12chem": 0.6500711697722568,
+      "tls_vs_infl_auroc_bcell": 0.6583203933747411,
+      "delta_pr_auc_tls_vs_infl": -0.04125982763221403
+    },
+    {
+      "sample_id": "LC2",
+      "n_obs": 2935,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1813,
+        "TUM": 514,
+        "NOR": 490,
+        "TLS": 88,
+        "INFL": 30
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1813,
+        "TUM": 514,
+        "NOR": 490,
+        "TLS": 88,
+        "INFL": 30
+      },
+      "n_tls": 88,
+      "n_infl": 30,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.1288888580294998,
+      "tls_vs_rest_pr_auc_bcell": 0.4369214324765672,
+      "tls_vs_rest_auroc_12chem": 0.5125340689291367,
+      "tls_vs_rest_auroc_bcell": 0.5587469228064006,
+      "tls_vs_infl_pr_auc_12chem": 0.8777876002880947,
+      "tls_vs_infl_pr_auc_bcell": 0.8886062256720808,
+      "tls_vs_infl_auroc_12chem": 0.6827651515151515,
+      "tls_vs_infl_auroc_bcell": 0.659469696969697,
+      "delta_pr_auc_tls_vs_infl": -0.010818625383986147
+    },
+    {
+      "sample_id": "LC3",
+      "n_obs": 3780,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1660,
+        "NOR": 929,
+        "TUM": 772,
+        "TLS": 344,
+        "INFL": 42,
+        "LN": 33
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1660,
+        "NOR": 929,
+        "TUM": 772,
+        "TLS": 344,
+        "INFL": 42,
+        "LN": 33
+      },
+      "n_tls": 344,
+      "n_infl": 42,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.20971753768389886,
+      "tls_vs_rest_pr_auc_bcell": 0.3278931917073845,
+      "tls_vs_rest_auroc_12chem": 0.5754578161009848,
+      "tls_vs_rest_auroc_bcell": 0.637221251047559,
+      "tls_vs_infl_pr_auc_12chem": 0.8959478385280983,
+      "tls_vs_infl_pr_auc_bcell": 0.9046705678269986,
+      "tls_vs_infl_auroc_12chem": 0.4168397009966778,
+      "tls_vs_infl_auroc_bcell": 0.4727297895902547,
+      "delta_pr_auc_tls_vs_infl": -0.008722729298900278
+    },
+    {
+      "sample_id": "LC4",
+      "n_obs": 2939,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 2002,
+        "NOR": 457,
+        "TUM": 257,
+        "TLS": 120,
+        "INFL": 103
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 2002,
+        "NOR": 457,
+        "TUM": 257,
+        "TLS": 120,
+        "INFL": 103
+      },
+      "n_tls": 120,
+      "n_infl": 103,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.1457364418755757,
+      "tls_vs_rest_pr_auc_bcell": 0.12034277225223355,
+      "tls_vs_rest_auroc_12chem": 0.4850979192166463,
+      "tls_vs_rest_auroc_bcell": 0.3262035903712771,
+      "tls_vs_infl_pr_auc_12chem": 0.5732223451465497,
+      "tls_vs_infl_pr_auc_bcell": 0.5341872351582273,
+      "tls_vs_infl_auroc_12chem": 0.48592233009708735,
+      "tls_vs_infl_auroc_bcell": 0.43624595469255667,
+      "delta_pr_auc_tls_vs_infl": 0.03903510998832238
+    },
+    {
+      "sample_id": "LC5",
+      "n_obs": 2017,
+      "n_vars": 17845,
+      "label_col": "manual_anno",
+      "label_counts_raw": {
+        "UNASSIGNED": 1395,
+        "TUM": 312,
+        "NOR": 223,
+        "INFL": 56,
+        "TLS": 31
+      },
+      "label_counts_canonical": {
+        "UNASSIGNED": 1395,
+        "TUM": 312,
+        "NOR": 223,
+        "INFL": 56,
+        "TLS": 31
+      },
+      "n_tls": 31,
+      "n_infl": 56,
+      "n_genes_12chem_found": 11,
+      "tls_vs_rest_pr_auc_12chem": 0.0388837624833117,
+      "tls_vs_rest_pr_auc_bcell": 0.06452835212810161,
+      "tls_vs_rest_auroc_12chem": 0.17247966814038532,
+      "tls_vs_rest_auroc_bcell": 0.1774466459254407,
+      "tls_vs_infl_pr_auc_12chem": 0.3163992069684385,
+      "tls_vs_infl_pr_auc_bcell": 0.3625065611958791,
+      "tls_vs_infl_auroc_12chem": 0.36952764976958524,
+      "tls_vs_infl_auroc_bcell": 0.3557027649769585,
+      "delta_pr_auc_tls_vs_infl": -0.04610735422744061
+    }
+  ],
+  "errors": [],
+  "n_h5ad": 8,
+  "h5ad_paths": [
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\KC1.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\KC2.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\KC3.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\LC1.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\LC2.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\LC3.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\LC4.h5ad",
+    "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\processed\\zenodo_14620362\\TLS_VISIUM_USZ\\h5ad_preprocessed\\LC5.h5ad"
+  ],
+  "n_samples_scored": 8,
+  "primary_metric": "delta_pr_auc_tls_vs_infl (12-chemokine minus generic B-cell)",
+  "mean_delta_pr_auc_tls_vs_infl": -0.04333916006144109,
+  "median_delta_pr_auc_tls_vs_infl": -0.04368359092982732,
+  "per_sample_delta_pr_auc": {
+    "KC1": -0.08576992937645522,
+    "KC2": -0.09298857842726194,
+    "KC3": -0.10008134613359287,
+    "LC1": -0.04125982763221403,
+    "LC2": -0.010818625383986147,
+    "LC3": -0.008722729298900278,
+    "LC4": 0.03903510998832238,
+    "LC5": -0.04610735422744061
+  },
+  "mean_delta_pr_auc_excluding_KC2_LC4": -0.04879330200876486,
+  "mean_delta_pr_auc_KC2_LC4_only": -0.026976734219469778,
+  "gate0_interpretation": "12-chemokine TLS does NOT outperform B-cell control on TLS-vs-INFL (mean delta -0.043). Sensitivity: Meylan/PDAC maturation show only weak gains (<0.05). Proceed Aim1 with signature-failure as co-primary finding.",
+  "gate0_branch": "aim1_with_signature_failure_coprimary",
+  "sensitivity_summary": {
+    "twelve_chemokine_tls_mean_delta": -0.043339,
+    "meylan_tls_rcc_mean_delta": 0.036336,
+    "pdac_tls_maturation_core_mean_delta": 0.028357,
+    "nine_gene_tls_mean_delta": -0.020832,
+    "detail": "results/gate0/gate0_signature_sensitivity.json",
+    "decision_doc": "results/gate0/GATE0_DECISION.md"
+  },
+  "label_schema_note": "Zenodo USZ uses TLS/INFL/TUM/NOR/UNASSIGNED in manual_anno (not Immune)."
+}

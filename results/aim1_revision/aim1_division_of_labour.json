@@ -1,0 +1,18 @@
+{
+  "bcell_mean_auroc_mature_vs_early": 0.5162546016583338,
+  "best_structured": {
+    "programme": "organiser_fibroblast",
+    "n_slides": 7,
+    "mean_auroc": 0.6059943000040174,
+    "mean_auroc_bcell": 0.5162546016583338,
+    "mean_delta_auroc_vs_bcell": 0.0897396983456838,
+    "n_slides_beats_bcell": 5,
+    "wilcoxon_p_delta": 0.15625,
+    "mean_pr_auc": 0.6382621275200066,
+    "mean_delta_pr_vs_bcell": 0.0459965307282113
+  },
+  "bcell_near_chance": true,
+  "structured_beats_bcell": true,
+  "division_of_labour": true,
+  "note": "B-cell detects TLS vs INFL but fails to stage mature vs early; structured/organiser programmes provide staging signal."
+}

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use TLS-BENCH, please cite this software and the upstream Visium dataset."
+type: software
+title: "TLS-BENCH: spatial benchmark of tertiary lymphoid structure gene signatures"
+version: "1.0.0-benchmark"
+date-released: "2026-08-12"
+license: MIT
+repository-code: "https://github.com/vsanker21/TLS_BENCH"
+authors:
+  - name: "TN Omics"
+abstract: >-
+  Benchmark of published TLS transcriptomic signatures against expert Visium
+  annotation, with pre-locked advantage/failure thresholds versus a generic
+  B-cell programme. Exploratory bulk-consequence analysis did not meet
+  pre-specified class-changing gates; the deposited release is the spatial
+  benchmark paper package.
+keywords:
+  - tertiary lymphoid structures
+  - spatial transcriptomics
+  - Visium
+  - gene signatures
+  - benchmark
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.PENDING"
+    description: "Replace after Zenodo mints DOI from GitHub release tag v1.0.0-benchmark"

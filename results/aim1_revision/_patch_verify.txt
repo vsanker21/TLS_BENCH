@@ -1,0 +1,48 @@
+No published TLS gene signature clears a pre-specified advantage over a generic B-cell programme for spatial TLS versus inflammatory-aggregate detection, and chemokine-based panels underperform it
+
+TLS-BENCH Aim 1 — revised Results & Methods draft (Nature Communications Analysis framing)
+Computational study · generated 2026-08-12 · pre-locked thresholds retained
+
+Working manuscript text for internal revision. Discover/predict/nominate claims only. Pre-locked Δ PR-AUC thresholds (+0.05 clear advantage; −0.02 signature failure) and leave-one-slide jackknife standard errors are unchanged from the locked Aim 1 plan.
+
+Abstract
+
+Tertiary lymphoid structure (TLS) transcriptomic signatures are widely used as spatial and bulk proxies for organised antitumour immunity, yet their agreement with expert annotation—and their advantage over simpler lymphoid programmes—remains poorly quantified. We benchmarked published TLS signatures against expert Visium spot labels (Zenodo 14620362; kidney and lung; n = 8 slides) on the hard task of separating TLS from inflammatory aggregates (INFL), using a generic B-cell score as the primary control. No candidate cleared a pre-specified mean Δ PR-AUC of +0.05 versus B-cell (a threshold miss is distinct from underperforming the control: Meylan ranked above B-cell with jackknife 95% CI excluding zero, yet remained below +0.05). The classical 12-chemokine panel cannot be completely measured on these Visium feature tables (CCL3 absent); its Visium-measurable 11-gene subset underperformed B-cell control (mean Δ = −0.043 ± 0.017). Bulk TCGA scores of the 11- and 12-gene panels were nearly identical (Pearson r = 0.996), indicating that spatial underperformance is not an artefact of omitting CCL3 alone. Promoting PDAC Visium with H&E-derived CODA TLS masks (GSE277116; n = 12) as an Aim 1 replication cohort preserved the ranking of lymphoid-structured panels above chemokine panels, without any signature exceeding +0.05; the chemokine failure verdict itself was not replicated under CODA's different negative-class definition (Δ ≈ +0.003 versus −0.043 on expert Visium). Critically, generic B-cell scores failed to stage mature (MTLS/GC) versus early (ETLS) TLS (mean AUROC = 0.516), whereas organiser-fibroblast programmes showed a higher mean staging AUROC (Δ = +0.090, jackknife SE = 0.051; approx. 95% CI [-0.011, 0.191], which includes zero). Structured programmes are therefore the appropriate class to test for staging, rather than a claim of definitive staging improvement at n = 7. We therefore recommend a division of labour: use a compact B-cell programme for spatial TLS detection against inflammatory aggregates, and treat structured lymphoid/organiser signatures as the appropriate class to test for maturity staging.
+
+Methods
+
+Primary ground truth and replication cohort
+
+Primary ground truth was Zenodo 14620362 Visium with expert manual_anno labels (TLS, INFL, TUM, NOR, UNASSIGNED) on kidney (KC1–KC3) and lung (LC1–LC5) slides. The primary task was TLS versus INFL. Maturity labels (manual_anno_tls: ETLS, MTLS, GC) were used only for the staging analysis below. KC2 and LC4 were pre-flagged for possible misalignment and retained with leave-out sensitivity.
+
+As an Aim 1 replication cohort with an independent annotation modality, we analysed GSE277116 PDAC Visium joined to CODA TLS masks (0–100). TLS-positive spots were defined as TLS ≥ 50; negatives were TLS = 0, preferentially restricted to tumour-rich CODA context when available. This yields twelve samples and an H&E/CODA-derived rather than expert spot-histology label, testing whether the leaderboard transfers across annotation methods.
+
+Signature operationalisation and the CCL3 measurement issue
+
+Candidate signatures: Meylan RCC TLS, PDAC maturation core, 9-gene TLS, and the Coppola/Messina 12-chemokine panel. Primary negative control: generic B-cell (MS4A1, CD79A/B, CD19, BANK1, CD22, PAX5, IGKC, IGHM). Scorer for primary reporting: mean_z (pre-locked).
+
+CCL3 was absent from both Zenodo USZ and GSE277116 Visium feature tables. We therefore treat the Visium-measurable 11-gene chemokine subset (all 12-chemokine genes except CCL3) as the platform-honest operationalisation of that panel and report it as the primary chemokine result. The nominal 12-gene score on Visium is numerically identical to the 11-gene score when CCL3 is missing. To test whether the subset recapitulates the full panel where CCL3 is present, we computed both scores across TCGA bulk tumours (Toil RSEM gene TPM via UCSC Xena; n = 2500). Pearson r = 0.9955; Spearman ρ = 0.9957.
+
+Endpoints, prevalence, and decision rules
+
+Primary endpoint: within-slide PR-AUC for TLS versus INFL (or TLS+ versus TLS− in PDAC CODA); across slides/samples, mean Δ PR-AUC versus generic B-cell. Pre-locked thresholds: Δ > +0.05 clear advantage; Δ < −0.02 signature failure; otherwise cautionary. Jackknife SE across slides for the Visium cohort. Because TLS outnumbered INFL on most Visium slides, absolute PR-AUC is prevalence-inflated; we therefore co-report per-slide TLS prevalence, AUROC, and AP − prevalence, while retaining Δ-versus-B-cell as the decision metric.
+
+Staging (division-of-labour) analysis
+
+To test whether B-cell control advantage on detection is tautological, we asked whether the same B-cell score distinguishes mature (MTLS+GC) from early (ETLS) TLS. Structured programmes (Meylan, PDAC maturation, organiser fibroblast), including B-cell-residualised organiser scores, were compared by within-slide AUROC and PR-AUC. A division of labour is supported if B-cell staging AUROC is near chance while structured programmes improve staging.
+
+Results
+
+No published TLS signature clears the pre-specified detection advantage threshold
+
+On expert Visium TLS-versus-INFL, no candidate cleared +0.05 mean Δ PR-AUC versus B-cell (Figure 1a; Table 1). Meylan ranked first and beat B-cell with a jackknife 95% CI excluding zero (+0.036 ± 0.016; approx. CI +0.005 to +0.068), yet remained cautionary under the pre-locked threshold — a miss of +0.05 is not the same statement as underperforming the control. The Visium-measurable 11-chemokine panel failed (−0.043 ± 0.017; CI −0.077 to −0.010), identical to the nominal 12-gene score on this platform. AUROC deltas agreed in sign (Table 1). On PDAC CODA replication (Figure 1b), Meylan again ranked first without clearing threshold (+0.019 ± jackknife SE), and chemokine panels were near zero versus B-cell (cautionary, not failure, under a different negative-class definition): ranking of structured panels above chemokine panels was preserved, but the chemokine failure verdict was not replicated. As an influence check, LC3 alone contributed 386 of 1443 TLS+INFL spots (26.7%) at prevalence 0.891; excluding LC3 left the 11-chemokine failure intact (mean Δ = -0.048, still < −0.02).
+
+Figure 1. Dual-cohort Aim 1 leaderboard. Mean Δ PR-AUC versus generic B-cell for published TLS signatures on (a) expert Visium TLS vs INFL and (b) PDAC CODA TLS+ vs TLS−. Dashed lines: pre-locked thresholds (+0.05 / −0.02). Error bars: leave-one-slide/sample jackknife SE. No signature clears +0.05; chemokine failure on Visium is not reproduced as a failure verdict under CODA negatives.
+
+Table 1. Expert Visium leaderboard (TLS vs INFL; mean_z). Pre-locked thresholds applied. Footnote: mean TLS prevalence among TLS+INFL spots is 0.608 across slides (a property of the labelled spots, not of each signature) and is reported in Table 3 rather than repeated by row.
+
+Table 2. PDAC CODA replication leaderboard (TLS+ vs TLS−; mean_z), with leave-one-sample jackknife SE. Note: ranking of structured > chemokine panels is preserved; the Visium chemokine failure verdict is not replicated under CODA's TLS+ vs TLS− negative-class definition.
+
+The 12-chemokine panel is incompletely measurable on Visium
+
+CCL3 was missing from Visium feature tables in both cohorts. Bulk TCGA concordance between 11- and 12-gene chemokine scores was near-perfect (Pearson r = 0.99

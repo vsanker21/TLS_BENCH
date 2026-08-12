@@ -1,0 +1,10 @@
+Fig1_aim1_leaderboard_mean_z.pdf
+Fig1_aim1_leaderboard_mean_z.png
+Fig2_aim1_per_slide_delta_heatmap.pdf
+Fig2_aim1_per_slide_delta_heatmap.png
+Fig3_aim1_scorer_concordance.pdf
+Fig3_aim1_scorer_concordance.png
+Fig4_aim1_absolute_prauc_box.pdf
+Fig4_aim1_absolute_prauc_box.png
+Fig5_aim1_spatial_block_concordance.pdf
+Fig5_aim1_spatial_block_concordance.png

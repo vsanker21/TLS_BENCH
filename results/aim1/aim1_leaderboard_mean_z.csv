@@ -1,0 +1,5 @@
+signature,scorer,task,mean_delta_pr_auc_vs_bcell,jackknife_se,verdict,n_slides
+meylan_tls_rcc,mean_z,tls_vs_infl,0.03633641532651424,0.016139573474847787,cautionary,8
+pdac_tls_maturation_core,mean_z,tls_vs_infl,0.02835713568796744,0.01965481827159904,cautionary,8
+nine_gene_tls,mean_z,tls_vs_infl,-0.020832382575795512,0.020199295441919875,signature_failure,8
+twelve_chemokine_tls,mean_z,tls_vs_infl,-0.04333916006144109,0.01718517838966783,signature_failure,8

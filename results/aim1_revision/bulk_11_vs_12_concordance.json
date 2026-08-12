@@ -1,0 +1,10 @@
+{
+  "source": "TCGA Toil RSEM gene TPM (UCSC Xena)",
+  "dataset": "tcga_RSEM_gene_tpm",
+  "n_samples": 2500,
+  "pearson_r_11_vs_12": 0.9955065678232629,
+  "pearson_p": 0.0,
+  "spearman_r_11_vs_12": 0.9957300437328072,
+  "spearman_p": 0.0,
+  "interpretation": "If r\u22481, the Visium-measurable 11-gene subset recapitulates the full 12-chemokine bulk score; spatial failure of the measurable panel is not an artefact of omitting a non-recoverable CCL3 alone."
+}

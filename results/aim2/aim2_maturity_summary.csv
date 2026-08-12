@@ -1,0 +1,9 @@
+signature,scorer,n_slides,mean_delta,median_delta,n_slides_p_lt_0_05,n_slides_delta_pos
+organiser_fibroblast,mean_z,7,0.3864763653061698,0.23993422409198673,5,6
+pdac_tls_maturation_core,mean_z,7,0.35357805596465847,0.280439951171606,5,5
+generic_bcell,mean_z,7,0.2903345862572205,0.2802967130032859,3,5
+generic_bcell,rank_mean,7,0.041669915013374824,0.0408725764191431,4,5
+pdac_tls_maturation_core,rank_mean,7,0.020064444675736617,0.013177265133805238,3,5
+organiser_fibroblast,rank_mean,7,0.01667167900512342,0.010384597411520868,5,7
+trafficking_lec_hev,rank_mean,7,-0.005322544793692525,-0.0035551284102588454,0,2
+trafficking_lec_hev,mean_z,7,-0.05270832409419919,-0.013791235629823761,1,2

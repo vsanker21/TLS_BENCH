@@ -1,0 +1,85 @@
+{
+  "status": "ok",
+  "primary_radius": 3,
+  "definitions": {
+    "mature": [
+      "GC",
+      "MTLS"
+    ],
+    "early": [
+      "ETLS"
+    ],
+    "incremental": "within-slide OLS residual of programme mean_z on generic_bcell mean_z",
+    "excluded_margin": "TUM spots with non-TUM/non-UNASSIGNED neighbor (Chebyshev<=1), collars within R of TLS class"
+  },
+  "n_slides_primary": 6,
+  "summary": {
+    "delta_organiser_resid": {
+      "n_slides": 6,
+      "mean": 0.013538717825318106,
+      "median": -0.008323052205849162,
+      "wilcoxon_stat": 10.0,
+      "wilcoxon_p": 1.0,
+      "confirmatory_success": false
+    },
+    "delta_trafficking_resid": {
+      "n_slides": 6,
+      "mean": 0.008718003855995006,
+      "median": 0.029213981785653657,
+      "wilcoxon_stat": 7.0,
+      "wilcoxon_p": 0.5625
+    },
+    "delta_lymph_ctrl_resid": {
+      "n_slides": 6,
+      "mean": 0.0584289000537793,
+      "median": 0.022681894856652438,
+      "wilcoxon_stat": 7.0,
+      "wilcoxon_p": 0.5625
+    },
+    "delta_organiser_raw": {
+      "n_slides": 6,
+      "mean": 0.035049575595890566,
+      "median": 0.05610595081432592,
+      "wilcoxon_stat": 8.0,
+      "wilcoxon_p": 0.6875
+    },
+    "delta_bcell_raw": {
+      "n_slides": 6,
+      "mean": -0.013653708600614156,
+      "median": 0.013874289421056191,
+      "wilcoxon_stat": 10.0,
+      "wilcoxon_p": 1.0
+    },
+    "structure_delta_organiser_resid": {
+      "n_slides": 6,
+      "mean": 0.1255321933391948,
+      "median": 0.08932759365321338,
+      "wilcoxon_stat": 4.0,
+      "wilcoxon_p": 0.21875
+    },
+    "delta_organiser_resid_excl_flagged": {
+      "n_slides": 5,
+      "mean": 0.052105699563533545,
+      "wilcoxon_p": 0.8125
+    }
+  },
+  "radius_sensitivity": [
+    {
+      "radius": 2,
+      "n": 6,
+      "mean_delta_organiser_resid": 0.021149044246473712
+    },
+    {
+      "radius": 3,
+      "n": 6,
+      "mean_delta_organiser_resid": 0.013538717825318106
+    },
+    {
+      "radius": 4,
+      "n": 7,
+      "mean_delta_organiser_resid": 0.006577119844994765
+    }
+  ],
+  "per_slide_table": "f:\\Tumor Microenvironment\\TLS_BENCH\\results\\aim2\\aim2_formal_per_slide.csv",
+  "headline": "Confirmatory Aim2 organiser residual mature>early at excluded margin did NOT meet pre-specified success (mean>0 & Wilcoxon p<0.05)."
+}

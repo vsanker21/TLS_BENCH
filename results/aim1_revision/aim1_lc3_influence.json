@@ -1,0 +1,11 @@
+{
+  "mean_delta_all": -0.04333916006144106,
+  "mean_delta_excl_LC3": -0.04828436445608976,
+  "mean_delta_excl_KC2_LC4": -0.04879330200876481,
+  "mean_delta_excl_LC3_KC2_LC4": -0.05680741655073773,
+  "lc3_spots": 386,
+  "total_spots": 1443,
+  "lc3_fraction": 0.2674982674982675,
+  "lc3_prevalence": 0.8911917098445595,
+  "failure_survives_lc3_exclusion": true
+}

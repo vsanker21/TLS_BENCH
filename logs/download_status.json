@@ -1,0 +1,13 @@
+[
+  {
+    "id": "geo_GSE226997_RAW",
+    "dest": "f:\\Tumor Microenvironment\\TLS_BENCH\\data\\raw\\geo\\GSE226997\\GSE226997_RAW.tar",
+    "access": "open",
+    "required_for_gate0": false,
+    "notes": "CRC Visium (standard resolution) scale-tier transfer set",
+    "status": "downloaded",
+    "source_used": "curl:https://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226997/suppl/GSE226997_RAW.tar",
+    "size": 44193679360,
+    "sha256_prefix": "05fa5f53b91931c9bd580386203fbce64755fb55b773ab43def34a1938092b50"
+  }
+]
