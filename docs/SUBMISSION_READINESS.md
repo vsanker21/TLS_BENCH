@@ -16,9 +16,9 @@ Artifacts: `results/aim3_bulk_consequence/`.
 
 | # | Task | Status | Resolver |
 |---|------|--------|----------|
-| 1 | Tag release `v1.0.0-benchmark` → mint Zenodo DOI | in progress via GitHub+Zenodo | `{{TLS_BENCH_ZENODO_DOI_URL}}` |
+| 1 | Tag release `v1.0.0-benchmark` → mint Zenodo DOI | in progress via GitHub+Zenodo | `https://doi.org/10.5281/zenodo.PENDING` |
 | 2 | Replace manuscript/repo placeholders with DOI + OSF URL | script ready | `scripts/replace_availability_placeholders.py` |
-| 3 | Deposit OSF methods-lock so “pre-locked” is verifiable | package ready; needs `OSF_TOKEN` or UI | `{{TLS_BENCH_OSF_URL}}` |
+| 3 | Deposit OSF methods-lock so “pre-locked” is verifiable | package ready; needs `OSF_TOKEN` or UI | `https://osf.io/PENDING` |
 
 ## After DOIs exist
 

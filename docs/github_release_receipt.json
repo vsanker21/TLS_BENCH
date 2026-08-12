@@ -1,0 +1,7 @@
+{
+  "github_url": "https://github.com/vsanker21/TLS_BENCH",
+  "release_tag": "v1.0.0-benchmark",
+  "release_url": "https://github.com/vsanker21/TLS_BENCH/releases/tag/v1.0.0-benchmark",
+  "zenodo_next": "Enable TLS_BENCH at https://zenodo.org/account/settings/github/ then wait for DOI or create follow-up tag",
+  "osf_next": "Set OSF_TOKEN and run python scripts/deposit_osf_preregistration.py"
+}

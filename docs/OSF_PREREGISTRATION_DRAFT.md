@@ -94,8 +94,8 @@ DAC-restricted FASTQ not used. Only open Zenodo/GEO/10x CDN deposits.
 - Aim2 formal: `scripts/aim2_formal_margin.py`  
 - Cross-check: `scripts/aim2_imc_pdac_crosscheck.py`  
 - Aim3: `scripts/aim3_bulk_consequence.py`  
-- Code DOI (after mint): `{{TLS_BENCH_ZENODO_DOI_URL}}`  
-- This OSF project (after deposit): `{{TLS_BENCH_OSF_URL}}`
+- Code DOI (after mint): `https://doi.org/10.5281/zenodo.PENDING`  
+- This OSF project (after deposit): `https://osf.io/PENDING`
 
 ## 8. OSF upload checklist
 1. Create OSF project “TLS-BENCH” (or run `scripts/deposit_osf_preregistration.py` with `OSF_TOKEN`)  
