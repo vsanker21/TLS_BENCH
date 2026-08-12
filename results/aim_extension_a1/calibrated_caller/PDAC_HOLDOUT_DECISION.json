@@ -1,0 +1,12 @@
+{
+  "n_samples": 12,
+  "n_spots": 35241,
+  "mean_auroc_per_sample": 0.5049978865293056,
+  "mean_pr_auc_per_sample": 0.5853564360194643,
+  "pooled_auroc": 0.4827594035661936,
+  "pooled_pr_auc": 0.5572332672274775,
+  "pooled_brier": 0.3358355600913557,
+  "n_genes": 57,
+  "train": "all expert Visium TLS/INFL spots",
+  "test": "PDAC CODA TLS>=50 vs TLS==0 (tumour-rich negatives when available)"
+}

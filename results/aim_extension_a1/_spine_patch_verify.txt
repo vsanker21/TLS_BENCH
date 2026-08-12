@@ -1,0 +1,20 @@
+3 Heading 1: Abstract
+5 Heading 1: Methods
+6 Heading 2: Primary ground truth and replication cohort
+9 Heading 2: Signature operationalisation and the CCL3 measurement issue
+12 Heading 2: Endpoints, prevalence, and decision rules
+14 Heading 2: Staging (division-of-labour) analysis
+17 Heading 2: Amendment A1 extensions (declared)
+18 Heading 1: Results
+19 Heading 2: No published TLS signature clears the pre-specified detection advantage threshold
+27 Heading 2: The 12-chemokine panel is incompletely measurable on Visium
+31 Heading 2: Prevalence inflates absolute PR-AUC; Δ and AUROC protect inference
+37 Heading 2: Meylan’s cautionary rank is not a kidney-only transfer artefact
+41 Heading 2: Division of labour: B-cell detects; structured programmes are the class to test for staging
+49 Heading 2: Aim 2 confirmatory margin contrast — reporting note
+53 Heading 2: A calibrated gene-set caller outperforms uncalibrated signature means
+56 Heading 2: Unsupervised domains and deconvolution do not rescue detection
+59 Heading 2: Chemokine panels do not recover known TLS-like composition
+62 Heading 2: Failure is not explained by TLS region size alone
+63 Heading 1: Discussion
+65 Heading 1: Data and code

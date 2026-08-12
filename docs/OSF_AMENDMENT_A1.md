@@ -4,7 +4,7 @@
 **Date drafted / deposited:** 2026-08-12  
 **Parent registration:** https://osf.io/qpkbf (DOI [10.17605/OSF.IO/QPKBF](https://doi.org/10.17605/OSF.IO/QPKBF))  
 **Timestamped amendment record (Zenodo):** [10.5281/zenodo.21907502](https://doi.org/10.5281/zenodo.21907502)  
-**OSF project file deposit:** https://osf.io/gmqut/ (Amendment A1 markdown + findings uploaded; Open-Ended registration initiated at https://osf.io/hz9jm/ pending OSF single-admin approval workflow)  
+**OSF project file deposit:** https://osf.io/gmqut/ (Amendment A1 markdown + findings uploaded; Open-Ended registration initiated at https://osf.io/hz9jm/ approved and public; DOI 10.17605/OSF.IO/HZ9JM)  
 **Status:** Open amendment to the frozen methods lock. Aim 1 primary thresholds (**Δ PR-AUC vs `generic_bcell` > +0.05 advantage; < −0.02 failure**) remain **unchanged**. This document adds prospectively declared extension analyses motivated by the measurement-vs-method gap identified after Aim 1–3.
 
 ## Why amend (not silently extend)

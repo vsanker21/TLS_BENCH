@@ -49,11 +49,11 @@ Artifacts: `results/aim_extension_a1/method_benchmark/`
 ## A1.4 Calibrated caller
 
 - Elastic-net on 57 locked-panel genes; leave-one-slide-out.
-- Mean AUROC **0.743**; mean PR-AUC **0.834**; mean Brier **0.228**.
-- Operating point: median train threshold for precision target 0.70 → realised mean precision ≈ 0.63 / recall ≈ 0.94 (threshold conservative on probability scale; report calibration figure).
-- **Interpretation:** A calibrated instrument outperforms uncalibrated signature means under LOSLO, with overfitting risk acknowledged at n=8 slides — synthetic composition results (A1.2) are the mechanistic support.
+- Mean AUROC **0.743**; mean PR-AUC **0.834**; mean Brier **0.228** on expert Visium.
+- **PDAC CODA holdout** (train all Visium; TLS≥50 vs TLS=0): pooled AUROC **0.483**, mean per-sample AUROC **0.505** (near chance).
+- **Interpretation:** Release as a **Visium-calibrated** instrument with explicit external-modality caveat — not a universal TLS detector.
 
-Artifacts: `results/aim_extension_a1/calibrated_caller/`
+Artifacts: `results/aim_extension_a1/calibrated_caller/` (incl. `PDAC_HOLDOUT_DECISION.json`)
 
 ## What the paper becomes
 
