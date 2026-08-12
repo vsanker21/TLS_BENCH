@@ -353,9 +353,9 @@ def main():
         doc,
         "Primary Visium ground truth: Zenodo 14620362. Transfer: GSE277116 + CODA; supportive IMC: Zenodo 13764100. "
         "TCGA expression via UCSC Xena Toil (exploratory Aim 3 only; hard-stop inconclusive). "
-        "Analysis code and frozen outputs: {{TLS_BENCH_GITHUB_URL}} (release tag {{TLS_BENCH_RELEASE_TAG}}); "
-        "archived code DOI: {{TLS_BENCH_ZENODO_DOI_URL}}. "
-        "Methods-lock / OSF registration (verifies pre-locked thresholds): {{TLS_BENCH_OSF_URL}}. "
+        "Analysis code and frozen outputs: https://github.com/vsanker21/TLS_BENCH (release tag v1.0.0-benchmark); "
+        "archived code DOI: https://doi.org/10.5281/zenodo.PENDING. "
+        "Methods-lock / OSF registration (verifies pre-locked thresholds): https://osf.io/PENDING. "
         "Key scripts: aim1_revision_suite.py, aim2_formal_margin.py, aim3_bulk_consequence.py; "
         "plan: docs/AIM1_ANALYSIS_PLAN.md.",
         indent=False,
